@@ -7,8 +7,8 @@
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
     "preview": "vite preview",
-    "test": "vitest run",
-    "test:ui": "vitest --ui"
+    "test": "NODE_OPTIONS=--experimental-require-module vitest run",
+    "test:ui": "NODE_OPTIONS=--experimental-require-module vitest --ui"
   },
   "dependencies": {
     "pinia": "^3.0.4",
